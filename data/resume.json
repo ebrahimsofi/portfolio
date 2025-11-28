@@ -1,0 +1,206 @@
+{
+    "profile": {
+        "name": "Ebrahim Sofi",
+        "role": "Software Engineer",
+        "email": "sofi0008@umn.edu",
+        "phone": "+1 (612) 471-3931",
+        "linkedin": "linkedin.com/in/ebrahimhassansofi/",
+        "location": "Minneapolis, MN"
+    },
+    "education": [
+        {
+            "school": "University of Minnesota, Twin Cities",
+            "degree": "Bachelor of Science in Computer Science, Economics minor",
+            "date": "May 2026",
+            "gpa": "3.8"
+        }
+    ],
+    "experience": [
+        {
+            "company": "Juniper Networks / HPE",
+            "role": "Software Engineering Intern",
+            "location": "Sunnyvale, CA",
+            "date": "May 2025 – August 2025",
+            "tech": [
+                "Go",
+                "GoBGP",
+                "Docker",
+                "CI/CD",
+                "Jenkins",
+                "Python"
+            ],
+            "points": [
+                "Contributed to Juniper’s RoutingBot product by integrating and extending GoBGP to meet custom company requirements.",
+                "Configured and troubleshot BGP sessions across virtualized lab environments, applying knowledge of networking fundamentals (TCP/IP, DNS, OSI model) to improve reliability.",
+                "Engineered a BMP sidecar for GoBGP containers to simulate 100+ peer neighbors, significantly improving automated protocol test coverage and applied data-driven testing and performance validation",
+                "Containerized lab environments with Docker, eliminating manual VM setup and significantly improving infrastructure efficiency and scalability.",
+                "Built CI/CD pipelines in Jenkins and GitHub Actions, automating image builds and deployments and significantly reducing release cycle time."
+            ]
+        },
+        {
+            "company": "Roundglass",
+            "role": "AI Intern",
+            "location": "Bellevue, WA",
+            "date": "June 2024 – August 2024",
+            "tech": [
+                "Python",
+                "Docker",
+                "AWS"
+            ],
+            "points": [
+                "Architected and implemented a retrieval-augmented generation (RAG) pipeline using OpenAI embeddings and Elasticsearch, improving search relevance by 45% and reducing average query latency from 250ms to 80ms.",
+                "Developed Dockerized microservices in Python to automate ingestion of 10,000+ daily documents into AWS S3, boosting data freshness and increasing assistant query coverage by 60%.",
+                "Integrated a conversational AI assistant with database connectors and NLP pipelines, driving a 30% lift in user engagement and a 25% reduction in manual support tickets."
+            ]
+        },
+        {
+            "company": "Quark Software Inc",
+            "role": "Software Engineering Intern",
+            "location": "Chandigarh, India",
+            "date": "May 2023 – June 2023",
+            "tech": [
+                "Java",
+                "Spring Boot",
+                "Maven",
+                "AWS",
+                "Apache Tomcat"
+            ],
+            "points": [
+                "Designed an AI-driven content moderation service using Java, Spring Boot, and AWS Rekognition, processing 50,000+ images/day with 98% detection accuracy for offensive content.",
+                "Optimized microservices architecture to handle 3× traffic surges, reducing per-image processing time from 1.2s to 400ms and cutting infrastructure costs by 20%.",
+                "Built RESTful APIs integrated into Quark’s publishing platform, enabling real-time moderation workflows and decreasing manual review time by 70%."
+            ]
+        },
+        {
+            "company": "University of Minnesota, Twin Cities",
+            "role": "Undergraduate Teaching Assistant, Introduction to AI",
+            "location": "Minneapolis, MN",
+            "date": "September 2024 – Present",
+            "tech": [
+                "Python",
+                "Formal Logic",
+                "Graphs"
+            ],
+            "points": [
+                "Facilitated student mastery of search algorithms, knowledge representation inference via formal logic.",
+                "Designed problem sets, led debugging sessions, and held office hours exam prep workshops to improve course performance."
+            ]
+        },
+        {
+            "company": "HumanCap",
+            "role": "Intern",
+            "location": "Chandigarh",
+            "date": "Jun 2020 - Aug 2020",
+            "tech": [],
+            "points": [
+                "Worked as Intern in the Human Resources team.",
+                "Conducted 2 months research to understand the economic Impact of Pandemic for employees working in Blue Collar jobs in SMEs.",
+                "Analyzed the role of HR leadership during tough times.",
+                "Presented detailed report to the team after reaching out to several hundred employees in Manufacturing / Construction / Hospitality sector."
+            ]
+        },
+        {
+            "company": "Net Solutions",
+            "role": "Intern",
+            "location": "Chandigarh",
+            "date": "Jun 2017 - Aug 2017",
+            "tech": [
+                "Java"
+            ],
+            "points": [
+                "Worked closely with the web development team.",
+                "Helped build an enterprise level APP focused on environmental sciences to present accurate environmental awareness score cards."
+            ]
+        }
+    ],
+    "projects": [
+        {
+            "name": "Mood Analyzer with Music Suggester",
+            "tech": [
+                "OpenCV",
+                "TensorFlow",
+                "NLTK",
+                "React",
+                "Flask",
+                "Spotify API"
+            ],
+            "date": "2024",
+            "points": [
+                "Implemented mood detection via facial recognition or text analysis and recommended matching music through the Spotify API using OpenCV, TensorFlow, and NLTK."
+            ]
+        },
+        {
+            "name": "Search Optimization using RAG and Chatbot",
+            "tech": [
+                "RAG",
+                "Python",
+                "FastAPI",
+                "PostgreSQL",
+                "Docker"
+            ],
+            "date": "2024",
+            "points": [
+                "Integrated RAG with a chatbot to deliver context-aware responses by querying relevant data and generating accurate outputs, boosting reliability in data-heavy applications."
+            ]
+        }
+    ],
+    "leadership": [
+        {
+            "organization": "Undergraduate Consulting Club",
+            "role": "VP of Software Engineering",
+            "date": "Nov 2023–Present"
+        },
+        {
+            "organization": "MN Quants",
+            "role": "VP Strategy",
+            "date": "Sep 2023–Present"
+        }
+    ],
+    "skills": {
+        "languages": [
+            "Java",
+            "Python",
+            "JavaScript",
+            "CSS",
+            "C",
+            "OCaml",
+            "TypeScript",
+            "Go",
+            "SQL",
+            "R",
+            "PowerShell",
+            "Bash",
+            "JSON"
+        ],
+        "ai_ml": [
+            "OpenAI",
+            "NumPy",
+            "Pandas",
+            "Scikit-learn",
+            "Matplotlib"
+        ],
+        "databases": [
+            "PostgreSQL"
+        ],
+        "testing": [
+            "Jenkins"
+        ],
+        "tools": [
+            "FastAPI",
+            "Docker",
+            "Spring Boot",
+            "Maven",
+            "Apache Tomcat",
+            "AWS",
+            "Azure",
+            "Power BI",
+            "React",
+            "Flask",
+            "Git (CI/CD)",
+            "CRM Platforms"
+        ],
+        "os": [
+            "UNIX"
+        ]
+    }
+}

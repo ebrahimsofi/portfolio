@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ebrahim Sofi - Spotify Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <span class="spotify-green">Ebrahim</span> Sofi
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#" class="nav-link active" data-section="home"><i data-lucide="home"></i>
+                            Home</a></li>
+                    <li><a href="#" class="nav-link" data-section="search"><i data-lucide="search"></i> Search</a></li>
+                    <li><a href="#" class="nav-link" data-section="connect"><i data-lucide="link"></i> Let's Connect</a>
+                    </li>
+                </ul>
+            </nav>
+            <div class="playlists-section">
+                <ul class="playlist-list">
+                    <li><a href="#" class="nav-link" data-section="experience">Experience</a></li>
+                    <li><a href="#" class="nav-link" data-section="education">Education</a></li>
+                    <li><a href="#" class="nav-link" data-section="projects">Projects</a></li>
+                    <li><a href="#" class="nav-link" data-section="skills">Skills & Tools</a></li>
+                </ul>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content" id="main-content">
+            <header class="top-bar">
+                <div class="nav-arrows">
+                    <button disabled><i data-lucide="chevron-left"></i></button>
+                    <button disabled><i data-lucide="chevron-right"></i></button>
+                </div>
+                <div class="user-actions">
+                    <!-- Buttons removed -->
+                </div>
+            </header>
+
+            <div id="content-area">
+                <!-- Dynamic Content Injected Here -->
+            </div>
+        </main>
+
+        <!-- Player Footer -->
+        <footer class="player">
+            <div class="now-playing">
+                <div class="album-art">
+                    <i data-lucide="music"></i>
+                </div>
+                <div class="track-info">
+                    <div class="track-name">Ebrahim Sofi</div>
+                    <div class="artist-name">Software Engineer</div>
+                </div>
+                <button class="like-btn"><i data-lucide="heart"></i></button>
+            </div>
+
+            <div class="player-controls">
+                <div class="control-buttons">
+                    <button><i data-lucide="shuffle"></i></button>
+                    <button><i data-lucide="skip-back"></i></button>
+                    <button class="play-pause"><i data-lucide="play-circle"></i></button>
+                    <button><i data-lucide="skip-forward"></i></button>
+                    <button><i data-lucide="repeat"></i></button>
+                </div>
+                <div class="playback-bar">
+                    <span>0:00</span>
+                    <div class="progress-bar">
+                        <div class="progress"></div>
+                    </div>
+                    <span>4:00</span>
+                </div>
+            </div>
+
+            <div class="volume-controls">
+                <button><i data-lucide="mic-2"></i></button>
+                <button><i data-lucide="list-music"></i></button>
+                <button><i data-lucide="speaker"></i></button>
+                <div class="volume-bar">
+                    <div class="volume-level"></div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
