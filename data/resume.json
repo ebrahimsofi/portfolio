@@ -142,6 +142,16 @@
             "points": [
                 "Integrated RAG with a chatbot to deliver context-aware responses by querying relevant data and generating accurate outputs, boosting reliability in data-heavy applications."
             ]
+        },
+        {
+            "name": "Speech Background Reducer",
+            "tech": [
+                "Python"
+            ],
+            "date": "2025",
+            "points": [
+                "Developing a speech enhancer to reduce background noise."
+            ]
         }
     ],
     "leadership": [
